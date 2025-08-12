@@ -17,7 +17,6 @@ const ChatInput = ({ onSendMessage, isGenerating, onStopGenerating }: ChatInputP
     if (message.trim() && !isGenerating) {
       onSendMessage(message);
       setMessage("");
-      console.log(message)
     }
   };
 

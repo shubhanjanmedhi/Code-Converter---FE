@@ -1,12 +1,12 @@
 import { useTheme } from "next-themes";
-import { Sun, Moon, Trash2, MessageSquare } from "lucide-react";
+import { Sun, Moon, MessageSquare } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 interface ChatHeaderProps {
   onClearChat: () => void;
 }
 
-const ChatHeader = ({ onClearChat }: ChatHeaderProps) => {
+const ChatHeader = ({ }: ChatHeaderProps) => {
   const { theme, setTheme } = useTheme();
 
   const toggleTheme = () => {

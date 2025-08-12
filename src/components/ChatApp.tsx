@@ -68,11 +68,11 @@ const ChatApp = () => {
 
     try {
       const response = await axios.post(
-        "http://localhost:8001/convert",
+        "https://code-converter-server-lek2.onrender.com/convert",
         { message: content.trim() },
         { 
           signal: abortControllerRef.current.signal,
-          timeout: 30000 // 30 second timeout
+          timeout: 600000 // 60 second timeout
         }
       );
 
